@@ -1,0 +1,11 @@
+recordId,department,region,processingTimeMs,errorRate,throughput,customerSatisfaction,status,date
+1001,Support,West,380,0.02,124,4.4,healthy,2026-03-01
+1002,Support,West,620,0.08,91,3.7,warning,2026-03-02
+1003,Finance,Central,290,0.01,160,4.8,healthy,2026-03-02
+1004,Finance,East,710,0.11,88,3.2,critical,2026-03-03
+1005,Operations,East,340,0.03,133,4.3,healthy,2026-03-03
+1006,Operations,South,355,0.02,141,4.5,healthy,2026-03-04
+1007,Sales,West,420,0.04,129,4.1,healthy,2026-03-04
+1008,Sales,Central,810,0.12,76,3.1,critical,2026-03-05
+1009,Support,South,395,0.03,121,4.2,healthy,2026-03-05
+1010,Operations,West,360,0.02,148,4.6,healthy,2026-03-06
